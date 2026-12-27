@@ -1,0 +1,15 @@
+{
+  "name": "basalt-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chat with a Basalt server from LM Studio, with LM Studio's tools.",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/plugin.test.mjs"
+  },
+  "engines": { "node": ">=22.7" },
+  "dependencies": {
+    "@lmstudio/sdk": "^1.5.0"
+  }
+}
